@@ -1,3 +1,6 @@
+cd C:\Users\solbl\OneDrive\Desktop\Licuadora
+
+@'
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,3 +23,6 @@
 
 </body>
 </html>
+'@ | Set-Content -Path .\index.html -Encoding UTF8
+
+Select-String -Path .\index.html -Pattern "estilos\.css|motorcito\.js"
